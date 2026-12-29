@@ -49,12 +49,12 @@ The project board below is refreshed from my [portfolio repository](https://gith
 <!-- portfolio-projects:start -->
 | Project | Project brief | Primary language | Stars | Updated (UTC) |
 |---|---|---:|---:|---|
+| [rupy\-ai](https://github.com/VEB4697/rupy-ai) | 🛠️ Free, open\-source AI workbench for makers: track hardware inventory, get project ideas, plan budgets, schedule 3D\.\.\. | TypeScript | 0 | 2026-12-24 |
+| [pixhawk\-nrf24\-telemetry](https://github.com/VEB4697/pixhawk-nrf24-telemetry) | Open\-source MAVLink telemetry link for Pixhawk using nRF24L01\+ and ESP32\-C3 | C\+\+ | 1 | 2026-12-23 |
 | [aegis\-disaster\-intel](https://github.com/VEB4697/aegis-disaster-intel) | No description published yet\. | Python | 0 | 2026-12-20 |
 | [Arduino\-Based\-Ultrasonic\-Level\-Transmitter\-Calibration\-Using\-Iterative\-Interpolation](https://github.com/VEB4697/Arduino-Based-Ultrasonic-Level-Transmitter-Calibration-Using-Iterative-Interpolation) | No description published yet\. | MATLAB | 0 | 2026-10-22 |
-| [pixhawk\-nrf24\-telemetry](https://github.com/VEB4697/pixhawk-nrf24-telemetry) | Open\-source MAVLink telemetry link for Pixhawk using nRF24L01\+ and ESP32\-C3 | C\+\+ | 1 | 2026-10-22 |
 | [Ultrasonic\_Level\_Transmitter\_Calibration](https://github.com/VEB4697/Ultrasonic_Level_Transmitter_Calibration) | This is the easiest, cheapest, and most practical option among transmitter\-calibration themes\. It is visually clear,\.\.\. | Python | 0 | 2026-10-10 |
 | [underwater\-rov\-project](https://github.com/VEB4697/underwater-rov-project) | No description published yet\. | Shell | 0 | 2026-07-09 |
-| [plant\-watering\-system](https://github.com/VEB4697/plant-watering-system) | No description published yet\. | Not specified | 0 | 2026-07-03 |
 <!-- portfolio-projects:end -->
 
 ## 🎯 Current quests
@@ -86,6 +86,14 @@ The project board below is refreshed from my [portfolio repository](https://gith
 <br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=VEB4697&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity"/>
+
+</div>
+
+## 🧊 3D contribution calendar
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D visualization of my GitHub contribution calendar"/>
 
 </div>
 
